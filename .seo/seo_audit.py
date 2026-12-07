@@ -453,7 +453,7 @@ def run(dist: Path, cfg: dict) -> tuple[Audit, dict]:
             elif len(desc) < 70:
                 au.add("Laag", "On-page", "desc-short", f"Meta description kort ({len(desc)} tekens).", url)
         h1s = [h for lvl, h in p.headings if lvl == 1]
-        if not h1s:
+        if not h1s and not (d["noindex"] and is_ignored(url)):
             au.add("Hoog", "On-page", "h1-missing", "Geen H1.", url)
         elif len(h1s) > 1:
             au.add("Middel", "On-page", "h1-multi", f"{len(h1s)} H1's.", url)
