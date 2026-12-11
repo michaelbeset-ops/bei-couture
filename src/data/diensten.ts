@@ -76,8 +76,8 @@ export const diensten: Dienst[] = [
     h1: 'Bruidsjurk op maat in',
     h1Accent: 'Rotterdam.',
     eyebrow: 'Bruidsjurk op maat',
-    title: 'Bruidsjurk op maat laten maken in Rotterdam | Bei Couture',
-    description: 'Trouwjurk op maat laten maken in Rotterdam. Ook een gekleurde trouwjurk of een trouwjurk in een grote maat. Bruidsatelier Bei Couture, Hoogstraat 89A.',
+    title: 'Bruidsjurk of trouwjapon op maat in Rotterdam | Bei Couture',
+    description: 'Trouwjurk of trouwjapon op maat laten maken in Rotterdam. Ook een gekleurde trouwjurk of een trouwjurk in een grote maat. Bruidsatelier Bei Couture, Hoogstraat 89A.',
     lead: 'Een trouwjurk op maat die precies past, in het model en de kleur die jij voor je ziet. Bei maakt hem van begin tot eind zelf, in haar atelier aan de Hoogstraat.',
     intro: [
       'Je hoeft geen rek met jurken door te passen en te hopen dat er eentje bij zit. Hier begint het bij jouw idee.',
@@ -148,7 +148,7 @@ export const diensten: Dienst[] = [
     h1: 'Trouwjurk vermaken in',
     h1Accent: 'Rotterdam.',
     eyebrow: 'Trouwjurk vermaken',
-    title: 'Trouwjurk vermaken Rotterdam | Bruidsatelier Bei Couture',
+    title: 'Trouwjurk of bruidsjurk vermaken in Rotterdam | Bei Couture',
     description: 'Trouwjurk of bruidsjurk laten vermaken in Rotterdam (wedding dress alterations): innemen, uitleggen, inkorten of opnieuw passend maken. Bruidsatelier Bei Couture, Hoogstraat 89A.',
     lead: 'Je jurk is bijna goed, maar nog niet helemaal van jou. In het atelier wordt hij ingenomen, uitgelegd of ingekort tot hij zit alsof hij voor jou gemaakt is.',
     intro: [
