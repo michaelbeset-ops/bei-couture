@@ -349,7 +349,7 @@ export const diensten: Dienst[] = [
     h1: 'Galajurk of avondjurk op maat in',
     h1Accent: 'Rotterdam.',
     eyebrow: 'Gala en avond',
-    title: 'Galajurk op maat laten maken in Rotterdam | Bei Couture',
+    title: 'Galajurk of avondjurk op maat in Rotterdam | Bei Couture',
     description: 'Galajurk of avondjurk op maat laten maken of vermaken in Rotterdam. Bruidsatelier Bei Couture, Hoogstraat 89A. Afspraken kunnen al vanaf 9:00 uur.',
     lead: 'Voor een gala, een jubileum of een feest waar je er echt wilt staan. Een jurk die niemand anders heeft, in jouw kleur en op jouw maat.',
     intro: [
